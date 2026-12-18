@@ -1,5 +1,5 @@
 // Все картинки лежат в public/images
-const img = (name) => `/images/${name}`;
+const img = (name) => `${import.meta.env.BASE_URL}images/${name}`;
 
 export const images = {
   heroMain: img('hero-main.png'),
